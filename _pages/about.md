@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am Junteng Liu, a first-year PhD candidate at the HKUST NLP Group. I am advised by Professor Junxian He, and my research focuses on natural language processing and machine learning. I graduated from Shanghai Jiao Tong University (SJTU) in June 2024.
+I am Junteng Liu, a first-year PhD candidate at the HKUST NLP Group, led by Professor Junxian He. Professor Junxian He is my PhD supervisor and also advised me during my undergraduate studies at SJTU. My research focuses on natural language processing and machine learning. I graduated from Shanghai Jiao Tong University (SJTU) in June 2024.
 
 ## Academic Background
 
